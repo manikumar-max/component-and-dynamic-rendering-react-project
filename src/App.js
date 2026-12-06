@@ -13,7 +13,7 @@ const foodItems = [
       details: "Rich garlic parmesan sauce",
       rating: "4.7",
       time: "20-25 min",
-      image: "assets/Creamy Alfredo Pasta.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Creamy Alfredo Pasta.avif"
     },
     {
       id: 2,
@@ -22,7 +22,7 @@ const foodItems = [
       details: "Soft tortillas with pickled onions",
       rating: "4.5",
       time: "15-20 min",
-      image: "assets/Spicy Mexican Tacos.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Spicy Mexican Tacos.avif"
     },
     {
       id: 3,
@@ -31,7 +31,7 @@ const foodItems = [
       details: "Smoky grilled cottage cheese gravy",
       rating: "4.8",
       time: "25-30 min",
-      image: "assets/Paneer Tikka Bowl.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Paneer Tikka Bowl.avif"
     },
     {
       id: 4,
@@ -40,7 +40,7 @@ const foodItems = [
       details: "Chilled mixed berries & cream",
       rating: "4.6",
       time: "10-15 min",
-      image: "assets/Berry Smoothie Shake.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Berry Smoothie Shake.avif"
     },
     {
       id: 5,
@@ -49,7 +49,7 @@ const foodItems = [
       details: "Fresh basil, mozzarella & tomato",
       rating: "4.8",
       time: "25-30 min",
-      image: "assets/Margherita Woodfire Pizza.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Margherita Woodfire Pizza.avif"
     },
     {
       id: 6,
@@ -58,7 +58,7 @@ const foodItems = [
       details: "Crunchy patty with spicy mayo",
       rating: "4.5",
       time: "15-20 min",
-      image: "assets/Crispy Chicken Burger.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Crispy Chicken Burger.avif"
     },
     {
       id: 7,
@@ -67,7 +67,7 @@ const foodItems = [
       details: "Fresh nigiri and maki rolls",
       rating: "4.9",
       time: "30-35 min",
-      image: "assets/Salmon Sushi Platter.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Salmon Sushi Platter.avif"
     },
     {
       id: 8,
@@ -76,7 +76,7 @@ const foodItems = [
       details: "Fragrant basmati rice with spices",
       rating: "4.7",
       time: "25-30 min",
-      image: "assets/Hyderabadi Veg Biryani.webp"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Hyderabadi Veg Biryani.webp"
     },
     {
       id: 9,
@@ -85,7 +85,7 @@ const foodItems = [
       details: "Romaine lettuce, croutons & parmesan",
       rating: "4.4",
       time: "10-15 min",
-      image: "assets/Classic Caesar Salad.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Classic Caesar Salad.avif"
     },
     {
       id: 10,
@@ -94,7 +94,7 @@ const foodItems = [
       details: "Rich broth with noodles & soft egg",
       rating: "4.8",
       time: "20-25 min",
-      image: "assets/Spicy Ramen Bowl.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Spicy Ramen Bowl.avif"
     },
     {
       id: 11,
@@ -103,7 +103,7 @@ const foodItems = [
       details: "Warm cake with molten choco center",
       rating: "4.9",
       time: "15-20 min",
-      image: "assets/Chocolate Lava Cake.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Chocolate Lava Cake.avif"
     },
     {
       id: 12,
@@ -112,7 +112,7 @@ const foodItems = [
       details: "Espresso, cold milk & caramel drizzle",
       rating: "4.6",
       time: "10-15 min",
-      image: "assets/Iced Caramel Macchiato.webp"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Iced Caramel Macchiato.webp"
     },
     {
       id: 13,
@@ -121,7 +121,7 @@ const foodItems = [
       details: "Tortilla chips, jalapeños & salsa",
       rating: "4.5",
       time: "15-20 min",
-      image: "assets/Loaded Cheese Nachos.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Loaded Cheese Nachos.avif"
     },
     {
       id: 14,
@@ -130,7 +130,7 @@ const foodItems = [
       details: "Soft flatbreads with dal makhani",
       rating: "4.7",
       time: "20-25 min",
-      image: "assets/Butter Garlic Naan Combo.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Butter Garlic Naan Combo.avif"
     },
     {
       id: 15,
@@ -139,7 +139,7 @@ const foodItems = [
       details: "Triple-layered toasted veggie & cheese",
       rating: "4.4",
       time: "15-20 min",
-      image: "assets/Grilled Club Sandwich.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Grilled Club Sandwich.avif"
     },
     {
       id: 16,
@@ -148,7 +148,7 @@ const foodItems = [
       details: "Creamy cheesecake with mango glaze",
       rating: "4.8",
       time: "10-15 min",
-      image: "assets/Mango Alphonso Cheesecake.avif"
+      image: "https://manikumar-max.github.io/component-and-dynamic-rendering-react-project/assets/Mango Alphonso Cheesecake.avif"
     }
   ];
 function App() {
