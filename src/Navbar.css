@@ -1,0 +1,52 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.brand-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1b2420;
+}
+
+.brand-name span {
+  color: #16a34a;
+}
+
+.menu-list {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.menu-list a:hover {
+  color: #16a34a;
+}
+
+.signin-btn {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background-color: #15803d;
+}

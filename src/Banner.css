@@ -1,0 +1,68 @@
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: linear-gradient(to bottom, #ffffff, #eef9f1);
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 510px;
+}
+
+.top-tag {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #16a34a;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.hero-content h1 {
+  font-size: 46px;
+  color: #1b2420;
+  margin: 0 0 18px 0;
+  line-height: 1.2;
+}
+
+.hero-subtext {
+  font-size: 16px;
+  color: #526058;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.food-search {
+  display: flex;
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #d1e7d8;
+}
+
+.food-search input {
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.food-search button {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 450px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.12);
+}
